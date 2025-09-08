@@ -1,0 +1,12 @@
+version: "3.9"
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: test-room-api
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+
